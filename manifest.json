@@ -84,6 +84,15 @@
       "contentFolders": [
         "content/tiger"
       ]
+    },
+    {
+      "name": "Slow Rifle Unpack",
+      "tooltip": "Makes ALL rifles, including Siegers and Leviathans, use the slow rifle unpack animation.",
+      "group": "Other",
+      "type": "checkbox",
+      "contentFolders": [
+        "content/unpack"
+      ]
     }
   ]
 }
