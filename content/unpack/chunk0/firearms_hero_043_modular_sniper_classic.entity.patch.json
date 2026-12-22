@@ -1,0 +1,62 @@
+{
+	"tempHash": "0001BD7A2263A50C",
+	"tbluHash": "006598E0AEB3E0F0",
+	"patch": [
+		{
+			"SubEntityOperation": [
+				"534883f4e971c08e",
+				{
+					"PatchArrayPropertyValue": [
+						"m_AnimList",
+						[
+							{ "RemoveItemByValue": "a2a5970fecf484c0" },
+							{
+								"AddItemBefore": [
+									"6a94ef3cba5bf54a",
+									"a2a5970fecf484c0"
+								]
+							}
+						]
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"89a0e08a7ece7be4",
+				{
+					"AddProperty": [
+						"m_PosHandAttach",
+						{
+							"type": "SEntityTemplateReference",
+							"value": "cafe70bab5b8e71c"
+						}
+					]
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe70bab5b8e71c",
+				{
+					"parent": "0d3de8c6f4994569",
+					"name": "HandAttacher_BullpupGrip",
+					"factory": "[modules:/zhandattacher.class].pc_entitytype",
+					"blueprint": "[modules:/zhandattacher.class].pc_entityblueprint",
+					"properties": {
+						"m_eGripAnimType": {
+							"type": "EItemGripType",
+							"value": "IGT_Firearm_AssaultRifle_Bullpup"
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "0d3de8c6f4994569",
+							"postInit": true
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}
